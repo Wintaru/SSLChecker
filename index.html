@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSL Certificate Checker | Don't Panic Labs</title>
+  <meta name="description" content="Verify your website's SSL certificate is correctly installed. Check expiration, issuer, and domain coverage.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo-text">Don't Panic Labs</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>SSL Certificate Checker</h1>
+      <p>Verify your website's SSL certificate is correctly installed</p>
+    </section>
+
+    <section class="checker">
+      <div class="input-group">
+        <label for="domain">Enter Domain:</label>
+        <input
+          type="text"
+          id="domain"
+          placeholder="example.com"
+          aria-label="Domain name"
+          autocomplete="off"
+        >
+        <button id="checkBtn">
+          Check Certificate
+        </button>
+      </div>
+
+      <div id="results" class="results hidden"></div>
+      <div id="error" class="error hidden"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Don't Panic Labs. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/certificate-parser.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
